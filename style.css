@@ -1,0 +1,112 @@
+:root {
+    --bg-color: #fdfaf3;
+    --text-color: #2c2c2c;
+    --accent-color: #8b0000;
+    --border-color: #333;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.academic-header {
+    text-align: center;
+    border-bottom: 2px solid var(--border-color);
+    margin-bottom: 40px;
+    padding-bottom: 10px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: #555;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin: 10px 0;
+    line-height: 1.1;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.meta-data {
+    font-style: italic;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+    margin: 20px 0;
+}
+
+.lead-paragraph {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f0ede5;
+    border-left: 6px solid var(--accent-color);
+}
+
+h2, h3 {
+    color: var(--accent-color);
+    font-family: 'Times New Roman', serif;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+.interview-box {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 25px;
+    margin: 30px 0;
+}
+
+.highlight-box {
+    background-color: #f9f9f9;
+    border: 1px dashed var(--border-color);
+    padding: 20px;
+    margin: 20px 0;
+    display: none;
+}
+
+.btn-toggle {
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: sans-serif;
+    border-radius: 4px;
+}
+
+footer {
+    margin-top: 60px;
+    text-align: center;
+    font-size: 0.8rem;
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+    color: #666;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    margin: 15px 0;
+    padding: 5px;
+    background-color: #fff;
+    border-radius: 10px;
+}
